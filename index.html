@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Hostel Room Booking System</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<div class="background"></div>
+
+<!-- LOGIN PAGE -->
+<div class="login-container" id="loginPage">
+
+<div class="glass-card">
+
+<h1><i class="fas fa-building"></i> Smart Hostel</h1>
+<p>Book Your Perfect Room</p>
+
+<input type="text" id="studentId" placeholder="Student ID">
+
+<input type="password" id="password" placeholder="Password">
+
+<div class="links">
+<a href="#">Forgot Password?</a>
+<a href="#">Sign Up</a>
+</div>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboard">
+
+<header>
+
+<h2>🏠 Smart Hostel Dashboard</h2>
+
+<div class="toggle">
+
+<span>🌙</span>
+<label class="switch">
+<input type="checkbox" id="modeToggle">
+<span class="slider"></span>
+</label>
+
+</div>
+
+</header>
+
+<!-- STATS -->
+<div class="stats">
+
+<div class="card">
+<h3>120</h3>
+<p>Total Rooms</p>
+</div>
+
+<div class="card">
+<h3>45</h3>
+<p>Available</p>
+</div>
+
+<div class="card">
+<h3>75</h3>
+<p>Occupied</p>
+</div>
+
+<div class="card">
+<h3>12</h3>
+<p>Pending</p>
+</div>
+
+</div>
+
+<!-- PROFILE -->
+<div class="profile-section">
+
+<div class="profile-card">
+<h3>Student Profile</h3>
+
+<input type="file">
+
+<input type="text" placeholder="Student Name">
+
+<input type="text" placeholder="USN">
+
+<input type="text" placeholder="Department">
+
+</div>
+
+<!-- BOOKING -->
+<div class="booking-card">
+
+<h3>Book Your Room</h3>
+
+<select id="roomType" onchange="checkAvailability()">
+<option>Select Room Type</option>
+<option value="Single">Single Room</option>
+<option value="Double">Double Sharing</option>
+<option value="Triple">Triple Sharing</option>
+<option value="Deluxe">Deluxe Room</option>
+</select>
+
+<select>
+<option>Select Hostel Block</option>
+<option>Block A</option>
+<option>Block B</option>
+<option>Block C</option>
+</select>
+
+<select>
+<option>Select Floor</option>
+<option>Ground Floor</option>
+<option>1st Floor</option>
+<option>2nd Floor</option>
+<option>3rd Floor</option>
+</select>
+
+<input type="date">
+<input type="date">
+
+<p id="availability">
+Select Room Type
+</p>
+
+<button onclick="bookRoom()">
+Book Now
+</button>
+
+</div>
+
+</div>
+
+<!-- ROOM CARDS -->
+
+<h2 class="section-title">
+Available Rooms
+</h2>
+
+<div class="rooms">
+
+<div class="room-card">
+<h3>Single Room</h3>
+<p>Private Study Space</p>
+</div>
+
+<div class="room-card">
+<h3>Double Sharing</h3>
+<p>Comfort & Budget</p>
+</div>
+
+<div class="room-card">
+<h3>Triple Sharing</h3>
+<p>Economical Option</p>
+</div>
+
+<div class="room-card">
+<h3>Deluxe Room</h3>
+<p>Premium Facilities</p>
+</div>
+
+</div>
+
+<!-- AI CHAT -->
+
+<div class="chatbot">
+💬 Need Help?
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
